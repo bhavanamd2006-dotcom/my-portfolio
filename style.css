@@ -1,0 +1,158 @@
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+    background: #fdf6fb;
+    color: #4a3f5c;
+}
+header {
+    background: linear-gradient(135deg, #f8b4d9, #c3a6f0);
+    color: white;
+    padding: 30px 20px;
+}
+header h1 { margin: 0; }
+nav {
+    background: white;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(160,120,200,0.2);
+}
+nav a {
+    margin: 0 8px;
+    padding: 7px 16px;
+    text-decoration: none;
+    color: #7a4fb5;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+nav a:hover { background: #c3a6f0; color: white; }
+footer {
+    background: #e9d5f7;
+    color: #7a4fb5;
+    padding: 15px;
+    margin-top: 30px;
+}
+h2 { color: #8e4ec6; }
+
+.hero {
+    background: linear-gradient(135deg, #fbd3e9, #d9c2f5);
+    padding: 60px 20px;
+    color: #4a3f5c;
+}
+.avatar {
+    width: 110px;
+    height: 110px;
+    line-height: 110px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: white;
+    color: #b45fb5;
+    font-size: 40px;
+    font-weight: bold;
+    box-shadow: 0 4px 14px rgba(160,120,200,0.4);
+}
+.hello { margin: 0; font-size: 18px; }
+.hero h1 { font-size: 44px; margin: 5px 0 15px; color: #7a2f8f; }
+.tagline { margin: 5px 0; font-size: 17px; }
+.buttons { margin-top: 25px; }
+.btn {
+    display: inline-block;
+    margin: 6px;
+    padding: 12px 26px;
+    background: #b57edc;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+.btn:hover { transform: scale(1.08); box-shadow: 0 4px 12px rgba(160,120,200,0.5); }
+.btn-light { background: white; color: #8e4ec6; }
+
+.highlights { padding: 40px 20px 10px; }
+.card {
+    display: inline-block;
+    width: 240px;
+    margin: 10px;
+    padding: 20px;
+    background: white;
+    border-top: 5px solid #f48fc6;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(160,120,200,0.2);
+    vertical-align: top;
+    transition: 0.3s;
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 8px 18px rgba(160,120,200,0.35); }
+.card h3 { color: #8e4ec6; margin-top: 0; }
+.card p { font-size: 14px; }
+
+.about {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px 10px;
+    line-height: 1.7;
+}
+
+.education { padding: 20px 30px 30px; }
+.edu-card {
+    display: inline-block;
+    width: 260px;
+    margin: 10px;
+    padding: 15px;
+    background: white;
+    border-left: 5px solid #c3a6f0;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(160,120,200,0.2);
+    vertical-align: top;
+    text-align: left;
+    transition: 0.3s;
+}
+.edu-card:hover { transform: translateY(-6px); box-shadow: 0 8px 18px rgba(160,120,200,0.35); }
+.edu-card h3 { color: #8e4ec6; margin-top: 0; font-size: 16px; }
+.edu-card p { margin: 5px 0; font-size: 14px; }
+
+.skills { padding: 30px; }
+.skills span {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 22px;
+    background: #c3a6f0;
+    color: white;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.skills span:hover { transform: scale(1.1); background: #b57edc; }
+.soft span { background: #f48fc6; }
+.soft span:hover { background: #e870b3; }
+
+.projects { padding: 30px; }
+.project {
+    display: inline-block;
+    width: 260px;
+    margin: 10px;
+    padding: 15px;
+    background: white;
+    border-top: 5px solid #c3a6f0;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(160,120,200,0.2);
+    vertical-align: top;
+    text-align: left;
+    transition: 0.3s;
+}
+.project:hover { transform: translateY(-6px); box-shadow: 0 8px 18px rgba(160,120,200,0.35); }
+.project h3 { color: #8e4ec6; margin-top: 0; }
+.project p { margin: 5px 0; font-size: 14px; }
+
+.contact { padding: 30px; }
+.contact-box {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 20px 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(160,120,200,0.2);
+    text-align: left;
+}
+.contact-box a { color: #8e4ec6; text-decoration: none; }
+.contact-box a:hover { color: #f48fc6; text-decoration: underline; }
